@@ -84,6 +84,9 @@ print(zodziai)
 # ['vakaras, ', 'Lietuva']
 ```
 
+Visos list masyvų funkcijos:
+[https://www.w3schools.com/python/python_ref_list.asp](https://www.w3schools.com/python/python_ref_list.asp)
+
 
 ## Kaip sužinoti sąrašo dydį:
 
@@ -172,6 +175,9 @@ print(automobilis)
 
 # {'Gamintojas': 'Tesla', 'Modelis': 'Model S P100D'}
 ```
+
+Visos dictionary masyvų funkcijos:
+[https://www.w3schools.com/python/python_ref_dictionary.asp](https://www.w3schools.com/python/python_ref_dictionary.asp)
 
 # Ciklai
 Ciklas – operacijos kartojimas (tiek, kiek reikalauja sąlyga)
@@ -384,21 +390,7 @@ print(atlyginimai)
 ```
 
 # Užduotys
-
 ## 1 užduotis
-
-Sukurti norimą sąrašą ir žodyną ir juose:
-* Atspausdinti vieną norimą įrašą
-* Pridėti įrašą
-* Ištrinti įrašą
-* pakeisti įrašą
-
-Išbandyti kitas sąrašų ir žodynų funkcijas: clear(), index(), insert(), remove...
-
-[https://www.w3schools.com/python/python_ref_list.asp](https://www.w3schools.com/python/python_ref_list.asp)
-[https://www.w3schools.com/python/python_ref_dictionary.asp](https://www.w3schools.com/python/python_ref_dictionary.asp)
-
-## 2 užduotis
 
 Parašyti programą, kuri:
 * Leistų vartotojui įvesti skaičių.
@@ -407,7 +399,7 @@ Parašyti programą, kuri:
 
 Patarimas: Naudoti ciklą while, sąlygą if, break
 
-## 3 užduotis
+## 2 užduotis
 
 Sukurti programą, kuri:
 * Leistų vartotojui po vieną įvesti 5 žodžius
@@ -418,7 +410,7 @@ Sudėtingiau: kad programa leistų įvesti norimą žodžių kiekį
 
 Patarimas: Naudoti sąrašą (list), ciklą for, funkcijas len ir index
 
-## 4 užduotis
+## 3 užduotis
 
 **Kauliukų žaidimas**
 
@@ -436,24 +428,3 @@ import random
 
 print(random.randint(1, 6))
 ```
-
-## 5 užduotis
-
-Sukurti programą, kuri:
-* Leistų vartotojui įvesti metus
-* Atspausdintų „Keliamieji metai“, jei taip yra
-* Atspausdintų „Nekeliamieji metai“, jei taip yra
-
-## 6 užduotis
-
-Perdaryti 5 užduoti taip, kad programa atspausdintų visus keliamuosius metus, nuo 1900 iki 2100 metų.
-
-
-***
-**Keliamieji metai yra kas 4 metus, išskyrus paskutinius amžiaus metus, kurie keliamieji yra tik kas 400 metų**
-
-**Patarimas: Google! :)**
-
-***
-
-[Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Programos%20-%20Masyvai%2C%20ciklai)

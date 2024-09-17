@@ -159,41 +159,6 @@ print(kate5)
 # Spalva: Juoda, kojos: 4
 ```
 
-## Simbolių eilutė (String) kaip objektas
-
-```python
-pasisveikinimas = "Sveikas, pasauli"
-
-# Objekto tipas, pavadinimas
-print(type(pasisveikinimas))
-
-# <class 'str'>
-
-
-# Vieta darbinėje atmintyje
-print(id(pasisveikinimas))
-
-# 2053418975424
-
-
-# Reikšmė
-print(pasisveikinimas)
-
-# Sveikas, pasauli
-
-
-print(pasisveikinimas.split())
-
-# ['Sveikas,', 'pasauli']
-
-
-print(pasisveikinimas.upper())
-
-# SVEIKAS, PASAULI
-```
-
-[https://www.youtube.com/watch?v=YfleC1nWM6A](https://www.youtube.com/watch?v=YfleC1nWM6A)
-
 ## Kaip objektus sudėti į masyvą ir iš jo išimti:
 
 ```python

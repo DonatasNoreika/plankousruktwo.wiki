@@ -29,7 +29,7 @@
 * [Virtualios aplinkos, GIT](https://github.com/DonatasNoreika/plankousruktwo/wiki/Virtualios-aplinkos-(venv),-versijavimas-(GIT))
 
 11 paskaita
-* [Duomenų bazės 1](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)
+* [Duomenų bazės](https://github.com/DonatasNoreika/plankousruktwo/wiki/Duomen%C5%B3-baz%C4%97s)
 
 12 paskaita
 * [WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))

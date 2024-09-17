@@ -52,9 +52,7 @@ suo1.loti()
 # Au
 ```
 
-**4. Polimorfizmas (Polymorphism)** – galimybė operacijas (metodus) vykdyti skirtingai, priklausomai nuo konkrečios klasės (ar duomenų tipo) realizacijos, metodo kvietėjui nežinant apie tuos skirtumus. Tai pasiekiama perrašant tam tikrus metodus vaikinėse klasėse.
-
-Metodo (funkcijos) perrašymas (Overriding):
+## Metodo (funkcijos) perrašymas (Overriding):
 
 ```python
 class Gyvunas():
@@ -124,35 +122,6 @@ print(tevas.mokymosi_istaiga)
 
 print(vaikas.mokymosi_istaiga)
 # Čiurlionio menų gimnazija
-```
-
-
-## Kaip patikrinti, kokiai klasei priklauso objektas (biudžeto pavyzdys):
-```python
-class Irasas:
-    def __init__(self, suma):
-        self.suma = suma
-
-class PajamuIrasas(Irasas):
-    pass
-
-class IslaiduIrasas(Irasas):
-    pass
-
-biudzetas = []
-
-irasas1 = PajamuIrasas(2000)
-irasas2 = IslaiduIrasas(20)
-biudzetas.append(irasas1)
-biudzetas.append(irasas2)
-
-for x in biudzetas:
-    if isinstance(x, PajamuIrasas):
-        print(x.suma)
-        print("Čia pajamos")
-    elif isinstance(x, IslaiduIrasas):
-        print(x.suma)
-        print("Čia Išlaidos")
 ```
 # Užduotys
 

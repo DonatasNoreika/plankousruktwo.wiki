@@ -179,7 +179,7 @@ print(automobilis)
 Visos dictionary masyvų funkcijos:
 [https://www.w3schools.com/python/python_ref_dictionary.asp](https://www.w3schools.com/python/python_ref_dictionary.asp)
 
-# Ciklai
+# Ciklai (loops)
 Ciklas – operacijos kartojimas (tiek, kiek reikalauja sąlyga)
 
 Iteracija (lot. iteratio - kartojimas) – vienas operacijos pakartojimas

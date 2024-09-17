@@ -14,7 +14,7 @@
 * [Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais)
 
 6 paskaita
-* [Funkcijos](https://github.com/DonatasNoreika/python1lygis/wiki/Funkcijos)
+* [Funkcijos](https://github.com/DonatasNoreika/plankousruktwo/wiki/Funkcijos)
 
 7 paskaita
 * [Objektinis programavimas (I dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(I-dalis),-klas%C4%97s)

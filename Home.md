@@ -11,7 +11,7 @@
 * [Data, laikas, išimtys](https://github.com/DonatasNoreika/plankousruktwo/wiki/Data,-laikas,-i%C5%A1imtys)
 
 5 paskaita
-* [Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais)
+* [Darbas su failais](https://github.com/DonatasNoreika/plankousruktwo/wiki/Darbas-su-failais)
 
 6 paskaita
 * [Funkcijos](https://github.com/DonatasNoreika/plankousruktwo/wiki/Funkcijos)

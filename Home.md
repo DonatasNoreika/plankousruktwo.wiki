@@ -8,7 +8,7 @@
 * [Masyvai, ciklai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Masyvai,-ciklai)
 
 4 paskaita
-* [Boolean, data, laikas, išimtys](https://github.com/DonatasNoreika/python1lygis/wiki/Boolean,-data,-laikas,-i%C5%A1imtys)
+* [Data, laikas, išimtys](https://github.com/DonatasNoreika/plankousruktwo/wiki/Data,-laikas,-i%C5%A1imtys)
 
 5 paskaita
 * [Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais)

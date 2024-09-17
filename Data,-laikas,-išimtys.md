@@ -237,26 +237,6 @@ except FileNotFoundError:
 Galimų klaidų sąrašas:
 [https://docs.python.org/3/library/exceptions.html](https://docs.python.org/3/library/exceptions.html)
 
-## Finally
-(kodas, vykdomas nepaisant to, kas įvyksta try/except blokuose)
-
-```python
-try:
-    print(7 / 0)
-except:
-    print("Dalyba iš nulio negalima")
-finally:
-    print("Todėl įvykdysime daugybą: ")
-    print(7 * 7)
-print("Programa vykdoma toliau")
-
-
-# Dalyba iš nulio negalima
-# Todėl įvykdysime daugybą:
-# 49
-# Programa vykdoma toliau
-```
-
 ## Kaip panaudoti try/except įvedant duomenis:
 
 ```python

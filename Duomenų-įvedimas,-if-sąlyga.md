@@ -173,3 +173,32 @@ Sveiki, draugai,
 Ši pastraipa nebus vykdoma.
 """
 ```
+
+***
+# Užduotys
+## 1 užduotis
+Parašyti programą, kuri:
+* Leistų įvesti skaičius a ir b (int arba float)
+* Išvestų į ekraną „a mažesnis už b“, jei taip yra
+* Išvestų į ekraną „a lygu b“, jei taip yra
+* Išvestų į ekraną „a didesnis už b“, jei taip yra
+
+Patarimas: naudoti if, elif, else sąlygas
+
+## 3 užduotis
+Parašyti programą, kuri:
+* Leistų įvesti pirmą skaičių
+* Leistų įvesti antrą skaičių
+* Paklaustų, kokį matematinį veiksmą reiktų atliktų
+* Atspausdintų rezultatą: pasirinktų skaičių suma, daugybą ar pan.
+
+Patarimas: naudoti input(), if, print
+
+## 3 užduotis
+Parašyti programą, kuri:
+* Leistų įvesti skaičių
+* Išvesti į ekraną „Skaičius yra lyginis“, jei taip yra
+* Išvesti į ekraną „Skaičius yra nelyginis“, jei taip yra
+* Išvesti į ekraną „Skaičius dalinasi iš 3“, jei skaičius dalinasi iš trijų
+
+Patarimas: naudoti input(), if, print, %

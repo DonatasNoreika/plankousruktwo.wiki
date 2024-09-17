@@ -1,6 +1,6 @@
 # Kompiuterio paruošimas programavimui su Python:
 
-Reikės įsidiegti:
+## Reikės įsidiegti:
 * Python 3.x (nesvarbu kuri, geriausia - naujausia) – [www.python.org](https://www.python.org/downloads/)
 
 **Dėmesio!** Diegdami "Python", būtinai pažymėkite varnelę "Add Python 3.x to path"

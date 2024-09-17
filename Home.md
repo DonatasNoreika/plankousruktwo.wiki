@@ -26,8 +26,7 @@
 * [Importai, paleidžiamieji failai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Importai,-paleid%C5%BEiamieji-failai)
 
 10 paskaita
-* [Virtualios aplinkos, paleidžiamieji failai](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
-* [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
+* [Virtualios aplinkos, GIT](https://github.com/DonatasNoreika/plankousruktwo/wiki/Virtualios-aplinkos-(venv),-versijavimas-(GIT))
 
 11 paskaita
 * [Duomenų bazės 1](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)

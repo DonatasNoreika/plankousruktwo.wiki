@@ -196,6 +196,6 @@ Patarimas: naudoti input(), if, print
 
 ## 3 užduotis
 Sukurti programą, kuri:
-* Leistų vartotojui įvesti metus
+* Leistų vartotojui įvesti metus, kaip sveiką skaičių
 * Atspausdintų „Keliamieji metai“, jei taip yra
 * Atspausdintų „Nekeliamieji metai“, jei taip yra

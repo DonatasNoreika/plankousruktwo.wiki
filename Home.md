@@ -2,7 +2,7 @@
 * [Įžanga, kintamieji](https://github.com/DonatasNoreika/plankousruktwo/wiki/%C4%AE%C5%BEanga,-kintamieji)
 
 2 paskaita
-* [Kintamieji, if sąlyga](https://github.com/DonatasNoreika/python1lygis/wiki/Kintamieji,-if-s%C4%85lyga)
+* [Duomenų įvedimas, if sąlyga](https://github.com/DonatasNoreika/plankousruktwo/wiki/Duomen%C5%B3-%C4%AFvedimas,-if-s%C4%85lyga)
 
 3 paskaita
 * [Masyvai, ciklai](https://github.com/DonatasNoreika/python1lygis/wiki/Masyvai,-ciklai)

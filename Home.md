@@ -20,7 +20,7 @@
 * [Objektinis programavimas (I dalis)](https://github.com/DonatasNoreika/plankousruktwo/wiki/Objektinis-programavimas-(I-dalis))
 
 8 paskaita
-* [Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(II-dalis),-paveld%C4%97jimas)
+* [Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/plankousruktwo/wiki/Objektinis-programavimas-(II-dalis))
 
 9 paskaita
 * [Importai, paleidžiamieji failai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Importai,-paleid%C5%BEiamieji-failai)

@@ -32,7 +32,7 @@
 * [Duomenų bazės](https://github.com/DonatasNoreika/plankousruktwo/wiki/Duomen%C5%B3-baz%C4%97s)
 
 12 paskaita
-* [WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
+* [WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/plankousruktwo/wiki/WEB-vartotojo-s%C4%85sajos-k%C5%ABrimas-(su-Flask))
 
 13 paskaita
 * TESTAS, kurso pabaigimas

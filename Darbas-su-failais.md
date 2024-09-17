@@ -81,22 +81,6 @@ with open("failas.txt", 'a', encoding="utf-8") as failas:
 
 > Čia yra antras sakinys
 
-Kaip perrašyti tekstą norimoje vietoje:
-
-```python
-with open("failas.txt", 'w', encoding="utf-8") as failas:
-    failas.write("Test")
-    failas.write("Test")
-```
-> TestTest
-
-```python
-with open("failas.txt", 'w', encoding="utf-8") as failas:
-    failas.write("Test")
-    failas.seek(0)
-    failas.write("BE")
-```
-> BEst
 
 Kaip nuskaityti failą po vieną eilutę:
 

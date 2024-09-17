@@ -1,4 +1,4 @@
-# Kompiuterio paruošimas programavimui su Python:
+# Kompiuterio paruošimas darbui su Python:
 
 Reikės įsidiegti:
 * Python 3.x (nesvarbu kuri, geriausia - naujausia) – [www.python.org](https://www.python.org/downloads/)

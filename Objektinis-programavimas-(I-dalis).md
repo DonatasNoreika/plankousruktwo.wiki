@@ -16,14 +16,6 @@ print(kate1)
 print(kate2)
 ```
 
-
-```python
-class Kate:
-    def __init__(self, spalva, kojos):
-        self.spalva = spalva
-        self.kojos = kojos
-```
-
 Objekto klasė duomenų nesaugo. Ji yra lyg instrukcija, pagal kurią
 sukuriamas objektas (kuris saugo objekto duomenis).
 

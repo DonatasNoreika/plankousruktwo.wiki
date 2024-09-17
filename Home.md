@@ -17,7 +17,7 @@
 * [Funkcijos](https://github.com/DonatasNoreika/plankousruktwo/wiki/Funkcijos)
 
 7 paskaita
-* [Objektinis programavimas (I dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(I-dalis),-klas%C4%97s)
+* [Objektinis programavimas (I dalis)](https://github.com/DonatasNoreika/plankousruktwo/wiki/Objektinis-programavimas-(I-dalis))
 
 8 paskaita
 * [Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(II-dalis),-paveld%C4%97jimas)

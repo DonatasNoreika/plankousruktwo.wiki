@@ -185,7 +185,7 @@ Parašyti programą, kuri:
 
 Patarimas: naudoti if, elif, else sąlygas
 
-## 3 užduotis
+## 2 užduotis
 Parašyti programą, kuri:
 * Leistų įvesti pirmą skaičių
 * Leistų įvesti antrą skaičių

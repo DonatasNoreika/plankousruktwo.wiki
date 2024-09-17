@@ -211,5 +211,5 @@ while True:
 ## 2 užduotis
 Parašyti programą, kuri:
 * Sukurtų duomenų bazę, kurioje būtų lentelė su automobilio marke, modeliu, spalva, pagaminimo metais, ir kaina.
-* Leistų vartotojui automobilį su visais parametrais.
+* Leistų vartotojui įvesti automobilį su visais parametrais.
 * ieškoti įrašų pagal visus stulpelius. Vartotojas gali pasirinkti kuriuos parametrus paieškoje praleisti. Metus ir kainą vartotojas turėtų nurodinėti nuo -iki.

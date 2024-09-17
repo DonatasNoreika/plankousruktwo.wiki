@@ -124,6 +124,37 @@ if __name__ == "__main__":
 
 ```
 
+# EXE failų kūrimas
+
+## Pyinstaller diegimas Windows sistemoje
+
+Diegimas Windows komandinėje eilutėje cmd (Win, c, m, d, ENTER):
+
+```cmd
+C:\Users\Donoras\Desktop\Projektas>pip install pyinstaller
+```
+
+## Padarome EXE failą iš programos su konsole
+
+```python
+print("Sveikas, pasauli!")
+```
+
+## Atidarome cmd arba PyCharm terminalą:
+
+Paleidžiame terminale:
+```cmd
+pyinstaller --onefile sveiki.py
+```
+
+Problema: dukart spragtelėjus, langas iškart užsidaro
+
+Sprendimas:
+```python
+print("Sveikas, pasauli!")
+input("Norėdami uždaryti spauskite ENTER")
+```
+
 # Užduotys
 
 ## 1 užduotis

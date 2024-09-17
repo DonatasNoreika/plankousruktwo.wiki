@@ -248,11 +248,5 @@ Sukurti klasę Sukaktis, kuri turėtų savybę data (galima atskirai įvesti met
 * Prideda prie nurodytos datos nurodytą kiekį dienų ir gražina naują datą
 
 ## 3 užduotis:
-
-* Perdaryti 1 užduotį taip, kad jei kuriant objektą, nepaduodamas joks tekstas, veiksmai turi būti atliekami su „Zen of Python“ tekstu
-* Perdaryti 2 užduotį taip, kad jei kuriant objektą, nepaduodamas jokia data, veiksmai turi būti atliekami su programuotojo gimtadieniu
-
-## 4 užduotis:
-
-* Perdaryti 1 užduotį taip, kad spausdinant sakinio objektą, spausdintų ne objekto adresą, o įvestą tekstą
-* Perdaryti 2 užduotį taip, kad spausdinant datos objektą, spausdintų ne objekto adresą, o įvestą datą
+* Perdaryti 1 užduotį taip, kad spausdinant sakinio objektą, spausdintų ne objekto adresą, o įvestą tekstą (parašyti __repr__ metodą)
+* Perdaryti 2 užduotį taip, kad spausdinant datos objektą, spausdintų ne objekto adresą, o įvestą datą (parašyti __repr__ metodą)

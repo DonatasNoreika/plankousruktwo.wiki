@@ -251,18 +251,17 @@ while True:
 # Užduotys
 # 1 užduotis
 
-Parašyti programą, kuri:
-* Atspausdintų dabartinę datą ir laiką
-* Atimtų iš dabartinės datos ir laiko 5 dienas ir juos atspausdintų
-* Pridėti prie dabartinės datos ir laiko 8 valandas ir juos atspausdintų
-* Atspausdintų dabartinę datą ir laiką tokiu formatu: 2019 03 08, 09:57:17
+Parašyti kodą, kuris:
+1. Atspausdintų dabartinę datą ir laiką
+2. Atimtų iš dabartinės datos ir laiko 5 dienas ir juos atspausdintų
+3. Pridėtų prie dabartinės datos ir laiko 8 valandas ir juos atspausdintų
+4. Atspausdintų dabartinę datą ir laiką tokiu formatu: 2019 03 08, 09:57:17
 
 Patarimas: naudoti datetime, timedelta (from datetime import timedelta)
 
 [https://www.w3schools.com/python/python_datetime.asp](https://www.w3schools.com/python/python_datetime.asp)
 
 ## 2 užduotis
-
 Parašyti programą, kuri:
 * Leistų vartotojui įvesti norimą datą ir laiką (pvz. gimtadienį)
 * Paskaičiuotų ir atspausdintų, kiek nuo įvestos datos ir laiko praėjo:
@@ -283,7 +282,6 @@ skaicius = 4.66
 print(round(skaicius))
 ```
 
-## 3 užduotys
-
+## 3 užduotis
 Pakeisti 2 užduotį taip, kad neteisingai įvedus datą, programa mestų norimą pranešimą ir leistų pakartotį įvedimą (panaudoti
 try/except)

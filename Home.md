@@ -5,7 +5,7 @@
 * [Duomenų įvedimas, if sąlyga](https://github.com/DonatasNoreika/plankousruktwo/wiki/Duomen%C5%B3-%C4%AFvedimas,-if-s%C4%85lyga)
 
 3 paskaita
-* [Masyvai, ciklai](https://github.com/DonatasNoreika/python1lygis/wiki/Masyvai,-ciklai)
+* [Masyvai, ciklai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Masyvai,-ciklai)
 
 4 paskaita
 * [Boolean, data, laikas, išimtys](https://github.com/DonatasNoreika/python1lygis/wiki/Boolean,-data,-laikas,-i%C5%A1imtys)

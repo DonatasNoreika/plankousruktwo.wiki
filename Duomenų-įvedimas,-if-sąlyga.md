@@ -195,10 +195,7 @@ Parašyti programą, kuri:
 Patarimas: naudoti input(), if, print
 
 ## 3 užduotis
-Parašyti programą, kuri:
-* Leistų įvesti skaičių
-* Išvesti į ekraną „Skaičius yra lyginis“, jei taip yra
-* Išvesti į ekraną „Skaičius yra nelyginis“, jei taip yra
-* Išvesti į ekraną „Skaičius dalinasi iš 3“, jei skaičius dalinasi iš trijų
-
-Patarimas: naudoti input(), if, print, %
+Sukurti programą, kuri:
+* Leistų vartotojui įvesti metus
+* Atspausdintų „Keliamieji metai“, jei taip yra
+* Atspausdintų „Nekeliamieji metai“, jei taip yra

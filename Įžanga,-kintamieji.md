@@ -236,3 +236,32 @@ print(zodis.replace('Code', 'Music'))
 
 # Music Academy
 ```
+
+***
+# Užduotys
+## 1 užduotis
+Įsidiegti paskaitos pradžioje aprašytus Python ir PyCharm.
+
+## 2 užduotis
+Parašyti programą, kuri su eilute "Zen of Python" darytų šiuos
+veiksmus:
+* Atspausdintų paskutinį antro žodžio simbolį
+* Atspausdintų pirmą trečio žodžio simbolį
+* Atspausdintų tik pirmą žodį
+* Atspausdintų tik paskutinį žodį
+* Atspausdintų visą frazę atbulai
+* Atskirtų žodžius ir juos atspausdintų
+* Žodį "Python" pakeistų į "Programming" ir atspausdintų naują sakinį
+
+Patarimas: naudoti string karpymo įrankius, funkcijas split(), replace()
+## 3 užduotis
+Programoje išbandyti daugiau string funkcijų:
+* upper()
+* casefold()
+* capitalize()
+* count()
+* find()
+* ir t.t.
+
+Visas jas galite rasti čia:
+https://www.w3schools.com/python/python_ref_string.asp

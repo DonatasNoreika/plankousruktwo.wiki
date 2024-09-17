@@ -26,11 +26,6 @@ print(a)
 
 # 5
 
-a = int(5)
-print(a)
-
-# 5
-
 a = 7
 print(a)
 
@@ -129,18 +124,18 @@ print(b)
 ## Kėlimas laipsniu:
 
 ```python
-a = 2**2
+a = 2 ** 2
 print(a)
 
 # 4
 
-b = 5**3
+b = 5 ** 3
 print(b)
 
 # 125
 ```
 
-## Sveikojo skaičiaus ir liekanos paieška (floor division, ):
+## Sveikojo dalmens (floor division) ir liekanos (modulus) operatoriai:
 
 ```python
 a = 32 / 6

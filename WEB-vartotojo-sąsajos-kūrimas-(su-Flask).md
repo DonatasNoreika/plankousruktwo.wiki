@@ -247,23 +247,13 @@ Faile base.html:
 </html>
 ```
 # Užduotys
+Visas užduotis galima atlikti viename Flask projekte, atskiruose puslapiuose:
 
 ## 1 užduotis
 Sukurti programą, kuri turėtų statinį puslapį, pvz. localhost:5000 su norimu tekstu (rekomenduojama naudoti šablonus)
 
 ## 2 užduotis
-Sukurti programą, kuri įvedus norimą žodį adreso eilutėje (po / simbolio) ir paspaudus ENTER, atspausdintų jį penkis kartus.
-
-## 3 užduotis
-Sukurti programą, kuri puslapyje localhost:5000/keliamieji parodytų visus keliamuosius metus nuo 1900 iki 2100 metų.
-
-## 4 užduotis
 Sukurti programą, kuri leistų įvesti metus ir paspaudus patvirtinimo mygtuką parodytų, ar jie yra keliamieji.
 
-## 5 užduotis (papildoma)
-Patobulinti [anksčiau kurtą biudžeto programą (5 užduotis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(I-dalis),-klas%C4%97s), panaudojant Flask (bendravimui su vartotoju) ir SQLAlchemy (darbui su duomenų baze, kurioje bus saugomi pajamų ir išlaidų įrašai).
-
-***
-[Atsakymai (1-4 užduoties)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-atsakymai)
-
-[Biudžetas su Flask](https://github.com/DonatasNoreika/14_biudzetas_flask)
+## 3 užduotis (papildoma)
+Padaryti puslapį, kuriame galima būtų įvesti pajamas arba išlaidas (su - ženklu), peržiūrėti šiuos įrašus bei bendrą paskaičiuotą balansą.

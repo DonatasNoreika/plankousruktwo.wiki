@@ -140,7 +140,7 @@ print(b)
 # 125
 ```
 
-## Sveikojo skaičiaus ir liekanos paieška (div/mod):
+## Sveikojo skaičiaus ir liekanos paieška (floor division, ):
 
 ```python
 a = 32 / 6

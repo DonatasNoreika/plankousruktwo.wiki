@@ -250,10 +250,10 @@ Faile base.html:
 Užduotis patartina atlikti viename Flask projekte, atskiruose puslapiuose. Rekomenduojama naudoti html šablonus, dizainas pagal skonį:
 
 ## 1 užduotis
-Sukurti programą, kuri turėtų statinį puslapį, pvz. localhost:5000 su norimu tekstu.
+Sukurti statinį puslapį, pvz. localhost:5000 su norimu tekstu.
 
 ## 2 užduotis
-Sukurti programą, kuri leistų įvesti metus ir paspaudus patvirtinimo mygtuką parodytų, ar jie yra keliamieji.
+Sukurti puslapį, kuris leistų įvesti metus ir paspaudus patvirtinimo mygtuką parodytų, ar jie yra keliamieji.
 
 ## 3 užduotis (papildoma)
-Padaryti puslapį, kuriame galima būtų įvesti pajamas arba išlaidas (su - ženklu), peržiūrėti šiuos įrašus bei bendrą paskaičiuotą balansą.
+Sukurti puslapį, kuriame galima būtų įvesti pajamas arba išlaidas (su - ženklu), peržiūrėti juos bei paskaičiuotą visų sumų balansą.

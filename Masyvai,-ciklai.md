@@ -428,3 +428,5 @@ import random
 
 print(random.randint(1, 6))
 ```
+
+[Atsakymai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Atsakymai_3)

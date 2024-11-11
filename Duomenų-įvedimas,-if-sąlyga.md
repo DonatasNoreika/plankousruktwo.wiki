@@ -199,3 +199,5 @@ Sukurti programą, kuri:
 * Leistų vartotojui įvesti metus, kaip sveiką skaičių
 * Atspausdintų „Keliamieji metai“, jei taip yra
 * Atspausdintų „Nekeliamieji metai“, jei taip yra
+
+[Atsakymai](https://github.com/DonatasNoreika/plankousruktwo/wiki/atsakymai_2)

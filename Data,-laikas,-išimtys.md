@@ -285,3 +285,5 @@ print(round(skaicius))
 ## 3 užduotis
 Pakeisti 2 užduotį taip, kad neteisingai įvedus datą, programa mestų norimą pranešimą ir leistų pakartotį įvedimą (panaudoti
 try/except)
+
+[Atsakymai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Atsakymai_4)

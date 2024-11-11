@@ -289,3 +289,5 @@ Programoje išbandyti daugiau string funkcijų:
 
 Visas jas galite rasti čia:
 https://www.w3schools.com/python/python_ref_string.asp
+
+[Atsakymai](https://github.com/DonatasNoreika/plankousruktwo/wiki/atsakymai_1)

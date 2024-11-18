@@ -90,3 +90,29 @@ with open(f"{failo_pavadinimas}.txt", 'w', encoding="UTF-8") as file:
     file.write(visas_tekstas)
 ```
 
+# Užduotis 3
+```python
+import pickle
+
+try:
+    with open("zurnalas.pkl", "rb") as file:
+        zurnalas = pickle.load(file)
+except FileNotFoundError:
+    zurnalas = []
+
+while True:
+    veiksmas = int(input("1 - peržiūrėti\n2 - įvesti\n3 - balansas\n0 - išeiti\n"))
+    if veiksmas == 1:
+        print(zurnalas)
+    if veiksmas == 2:
+        suma = float(input("Įveskite pajamas/išlaidas (su - ženklu): "))
+        zurnalas.append(suma)
+        with open("zurnalas.pkl", 'wb') as file:
+            pickle.dump(zurnalas, file)
+    if veiksmas == 3:
+        print("Balansas:", sum(zurnalas))
+    if veiksmas == 0:
+        print("Viso gero")
+        break
+
+```

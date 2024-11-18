@@ -73,3 +73,20 @@ with open("tekstas.txt", 'r', encoding="UTF-8") as file:
     zodziai = len(senas_tekstas.split())
     print(didziosios, mazosios, skaiciai, zodziai)
 ```
+
+# Užduotis 2
+```python
+visas_tekstas = ""
+
+while True:
+    tekstas = input("Įveskite tekstą: ")
+    if not tekstas:
+        break
+    visas_tekstas += tekstas + "\n"
+
+failo_pavadinimas = input("Įveskite failo pavadinimą: ")
+
+with open(f"{failo_pavadinimas}.txt", 'w', encoding="UTF-8") as file:
+    file.write(visas_tekstas)
+```
+

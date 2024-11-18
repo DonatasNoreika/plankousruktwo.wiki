@@ -318,3 +318,5 @@ Sukurti minibiudžeto programą, kuri:
 
 Patarimas:
 * import pickle
+
+[Atsakymai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Atsakymai_5)

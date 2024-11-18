@@ -226,3 +226,5 @@ Sukurkite ir išsibandykite funkcijas, kurios:
 8. Išrikiuotų paduoto stringo žodžius nuo paskutinio iki pirmojo
 9. Gražina, ar paduoti metai yra keliamieji, ar ne.
 10. Atspausdina, kiek nuo paduotos sukakties praėjo metų, mėnesių, dienų, valandų, minučių, sekundžių.
+
+[Atsakymai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Atsakymai_6)

@@ -23,7 +23,7 @@
 * [Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/plankousruktwo/wiki/Objektinis-programavimas-(II-dalis))
 
 9 paskaita
-* [Virtualios aplinkos, GIT](https://github.com/DonatasNoreika/plankousruktwo/wiki/Virtualios-aplinkos-(venv),-versijavimas-(GIT))
+* [Importai, paleidžiamieji failai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Importai,-paleid%C5%BEiamieji-failai)
 
 10 paskaita
 * [Duomenų bazės](https://github.com/DonatasNoreika/plankousruktwo/wiki/Duomen%C5%B3-baz%C4%97s)
@@ -32,7 +32,7 @@
 * [WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/plankousruktwo/wiki/WEB-vartotojo-s%C4%85sajos-k%C5%ABrimas-(su-Flask))
 
 12 paskaita
-* [Importai, paleidžiamieji failai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Importai,-paleid%C5%BEiamieji-failai)
+* [Virtualios aplinkos, GIT](https://github.com/DonatasNoreika/plankousruktwo/wiki/Virtualios-aplinkos-(venv),-versijavimas-(GIT))
 
 13 paskaita
 * TESTAS, kurso pabaigimas

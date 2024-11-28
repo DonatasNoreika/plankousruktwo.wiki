@@ -179,3 +179,5 @@ Python faile padaryti šiuos veiksmus (atskirai, ne iškart):
 
 ## 3 užduotis
 Sukurti exe failą iš biudžeto programos, sukurtos darbo su failais paskaitoje (3 užduotis).
+
+[Atsakymai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Atsakymai_9)

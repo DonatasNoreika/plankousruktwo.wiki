@@ -151,3 +151,5 @@ Sukurti programą, kuri:
 * Sukurti norimą Darbuotojo objektą
 * Sukurti norimą NormalusDarbuotojas objektą
 * Su abiem objektais paleisti funkciją paskaiciuoti_atlyginima
+
+[Atsakymai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Atsakymai_8)

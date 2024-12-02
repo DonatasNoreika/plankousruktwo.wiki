@@ -58,11 +58,11 @@ if __name__ == "__main__":
 </head>
 <body>
 <h1>Skaičiavimai: </h1>
-{%for x in range(10)%}
-{%if x % 2 == 0 %}
-<p>{{x}}</p>
+{% for x in range(10) %}
+{% if x % 2 == 0 %}
+<p>{{ x }}</p>
 {% endif %}
-{%endfor%}
+{% endfor %}
 </body>
 </html>
 ```
@@ -96,8 +96,8 @@ if __name__ == "__main__":
 </head>
 <body>
 <h1>Žmonių sarašas: </h1>
-{%for vardas in sarasas%}
-<p>{{vardas}}</p>
+{% for vardas in sarasas %}
+<p>{{ vardas }}</p>
 {% endfor %}
 </body>
 </html>
@@ -153,7 +153,7 @@ if __name__ == "__main__":
     <title>Sveikiname</title>
 </head>
 <body>
-<h1>{{vardas}}, sveikiname prisijungus!</h1>
+<h1>{{ vardas }}, sveikiname prisijungus!</h1>
 </body>
 </html>
 ```
@@ -195,7 +195,7 @@ Failas templates/greetings.html:
 ```html
 {% extends "base.html" %}
 {% block content %}
-<h1>{{vardas}}, sveikiname prisijungus!</h1>
+<h1>{{ vardas }}, sveikiname prisijungus!</h1>
 {% endblock %}
 ```
 

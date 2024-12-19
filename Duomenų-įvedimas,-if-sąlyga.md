@@ -67,73 +67,62 @@ print(h)
 
 ![](https://github.com/DonatasNoreika/python1lygis/blob/master/operatoriai.jpg)
 
-# If sąlyga:
+# IF sąlyga:
 
 Jeigu (IF) [sąlyga], tuomet [veiksmas]
 
 ```python
-if 5 > 0:
-    print("5 yra daugiau už 0")
-# 5 yra daugiau už 0
-if 5 < 0:
-    print("5 yra daugiau už 0")
+skaicius = float(input("Įveskite skaičių: "))
+
+if skaicius > 0:
+    print("Skaičius teigiamas")
+
+if skaicius <= 0:
+    print("Skaičius mažesnis arba lygus 0")
+
 print("Programa baigta")
-
-# Programa baigta
-```
-
-```python
-skaicius = 25
-if skaicius < 100:
-    print("1: Skaičius yra mažesnis už 100")
-if skaicius > 10:
-    print("2: Skaičius yra didesnis už 10")
-if skaicius < 10:
-    print("3: Skaičius yra mažesnis už 10")
-
-# 1: Skaičius yra mažesnis už 100
-# 2: Skaičius yra didesnis už 10
-
-skaicius = 60
-if skaicius < 70:
-    print("Skaičius yra mažesnis už 70")
-    if skaicius > 15:
-        print("Skaičius yra tarp 15 ir 70")
-
-# Skaičius yra mažesnis už 70
-# Skaičius yra tarp 15 ir 70
-
-skaicius = 10
-
-# Skaičius yra mažesnis už 70
 ```
 
 ## Sąlyga ELSE (jei ne, tuomet):
-
 ```python
-skaicius = 56
-if skaicius == 50:
-    print("1: Skaičius yra lygus 50")
-else:
-    print("2: Skaičius nelygus 50")
+skaicius = float(input("Įveskite skaičių: "))
 
-# 2: Skaičius nelygus 50
+if skaicius > 0:
+    print("Skaičius teigiamas")
+else:
+    print("Skaičius neigiamas arba lygus 0")
+
+print("Programa baigta")
 ```
 
 ## Sąlyga ELIF (jei sąlyga netenkinama ir jei):
 ```python
-skaicius = 0
+skaicius = float(input("Įveskite skaičių: "))
 
 if skaicius > 0:
-    print("Teigiamas skaičius")
-elif skaicius == 0:
-    print("Nulis")
+    print("Skaičius teigiamas")
+elif skaicius < 0:
+    print("Skaičius neigiamas")
 else:
-    print("Neigiamas skaičius")
+    print("Skaičius lygus 0")
 
-# Nulis
+print("Programa baigta")
 ```
 
+## IF'as IF'e:
+```python
+skaicius = float(input("Įveskite skaičių: "))
+
+if skaicius % 2 == 0:
+    print("Skaičius lyginis")
+    if skaicius > 0:
+        print("Skaičius teigiamas")
+    else:
+        print("Skaičius neigiamas arba 0")
+else:
+    print("Skaičius nelyginis")
+print("Programa baigta")
+```
 
 ## Match bloko pavyzdys (if alternatyva):
 

@@ -160,7 +160,7 @@ print(darbuotojas1)
 
 ```python
 class Darbuotojas:
-    def __init__(self, vardas: str, pavarde: str, ikainis: int = 10):
+    def __init__(self, vardas: str, pavarde: str, ikainis: int = 30):
         self.vardas = vardas
         self.pavarde = pavarde
         self.ikainis = ikainis
@@ -168,7 +168,7 @@ class Darbuotojas:
     def __repr__(self):
         return f"Darbuotojas {self.vardas} {self.pavarde} ({self.ikainis})"
 
-darbuotojai = [Darbuotojas("Donatas", "Noreika"), Darbuotojas("Laura", "Doveikaitė", 22)]
+darbuotojai = [Darbuotojas("Donatas", "Noreika"), Darbuotojas("Laura", "Doveikaitė", 35)]
 
 for darbuotojas in darbuotojai:
     print(darbuotojas)

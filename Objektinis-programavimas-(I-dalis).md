@@ -6,14 +6,11 @@ Objektas – į vieną vienetą (klasę) sutalpintos susijusios savybės ir funk
 
 ## Kaip sukuriama objekto klasė:
 ```python
-class Kate:
+class Darbuotojas:
     pass
 
-kate1 = Kate()
-kate2 = Kate()
-
-print(kate1)
-print(kate2)
+darbuotojas1 = Darbuotojas()
+darbuotojas2 = Darbuotojas()
 ```
 
 Objekto klasė duomenų nesaugo. Ji yra lyg instrukcija, pagal kurią

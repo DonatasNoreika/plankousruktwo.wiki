@@ -183,6 +183,10 @@ darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis", 20)
 print(darbuotojas1)
 ```
 
+```
+<__main__.Darbuotojas object at 0x000002DD6458D670>
+```
+
 ```python
 class Darbuotojas:
     def __init__(self, vardas, pavarde, ikainis):
@@ -197,6 +201,10 @@ class Darbuotojas:
 ```python
 darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis", 20)
 print(darbuotojas1)
+```
+
+```
+Darbuotojas Tomas Jurgaitis (20)
 ```
 
 ## Kaip objektus sudėti į masyvą ir iš jo išimti:
@@ -215,6 +223,12 @@ darbuotojai = [Darbuotojas("Tomas", "Jurgaitis", 20), Darbuotojas("Donatas", "No
 
 for darbuotojas in darbuotojai:
     print(darbuotojas)
+```
+
+```
+Darbuotojas Tomas Jurgaitis (20)
+Darbuotojas Donatas Noreika (10)
+Darbuotojas Laura Doveikaitė (35)
 ```
 ## Kad nereikėtų taip kartotis:
 

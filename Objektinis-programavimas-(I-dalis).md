@@ -107,7 +107,7 @@ class Darbuotojas:
         self.pavarde = pavarde
         self.ikainis = ikainis
 
-    def dirbti(self, kartai = 1, anonimiskai = False):
+    def dirbti(self, kartai=1, anonimiskai=False):
         for x in range(kartai):
             if anonimiskai:
                 print("Darbuotojas dirba")

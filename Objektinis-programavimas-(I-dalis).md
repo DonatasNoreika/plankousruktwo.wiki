@@ -160,7 +160,7 @@ print(darbuotojas1)
 
 ```python
 class Darbuotojas:
-    def __init__(self, vardas, pavarde, ikainis=30):
+    def __init__(self, vardas, pavarde, ikainis):
         self.vardas = vardas
         self.pavarde = pavarde
         self.ikainis = ikainis
@@ -168,7 +168,7 @@ class Darbuotojas:
     def __repr__(self):
         return f"Darbuotojas {self.vardas} {self.pavarde} ({self.ikainis})"
 
-darbuotojai = [Darbuotojas("Donatas", "Noreika"), Darbuotojas("Laura", "Doveikaitė", 35)]
+darbuotojai = [Darbuotojas("Tomas", "Jurgaitis", 20), Darbuotojas("Donatas", "Noreika", 10), Darbuotojas("Laura", "Doveikaitė", 35)]
 
 for darbuotojas in darbuotojai:
     print(darbuotojas)
@@ -176,40 +176,32 @@ for darbuotojas in darbuotojai:
 ## Kad nereikėtų taip kartotis:
 
 ```python
-class Kate:
-    def __init__(self, vardas, amzius, spalva="juoda"):
-        # Savybės:
+class Darbuotojas:
+    def __init__(self, vardas, pavarde, ikainis):
         self.vardas = vardas
-        self.amzius = amzius
-        self.spalva = spalva
-
-    # Metodas:
-    def miaukseti(self, miauksejimas="Miau", kartai=1):
-        print(miauksejimas * kartai)
-
-    def __str__(self):
-        return f"Katė vardu {self.vardas}"
+        self.pavarde = pavarde
+        self.ikainis = ikainis
 
     def __repr__(self):
-        return f"Katė vardu {self.vardas}"
+        return f"Darbuotojas {self.vardas} {self.pavarde} ({self.ikainis})"
 
 
-kates = []
+darbuotojai = []
 
 while True:
-    pasirinkimas = int(input("Pasirinkite:\n1 - įvesti katę\n2 - peržiūrėti visas kates\n3 - išeiti iš programos\n"))
-    if pasirinkimas == 1:
-        vardas = input("Įveskite katės vardą")
-        amzius = int(input("Įveskite katės amžių"))
-        spalva = input("Įveskite katės spalvą")
-        kate = Kate(vardas, amzius, spalva)
-        kates.append(kate)
-    if pasirinkimas == 2:
-        for kate in kates:
-            print(kate)
-    if pasirinkimas == 3:
-        print("Viso gero")
-        break
+    veiksmas = int(input("1 - peržiūrėti\n2 - įvesti\n0 - išeiti\n"))
+    match veiksmas:
+        case 1:
+            print(darbuotojai)
+        case 2:
+            vardas = input("Vardas: ")
+            pavarde = input("Pavardė: ")
+            ikainis = int(input("Įkainis: "))
+            darbuotojas = Darbuotojas(vardas, pavarde, ikainis)
+            darbuotojai.append(darbuotojas)
+        case 0:
+            print("Viso gero")
+            break
 ```
 
 # Užduotys

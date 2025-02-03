@@ -30,25 +30,26 @@ metodais (Methods)
 
 Objekto klasė:
 ```python
-class Kate:
-    def __init__(self, spalva, kojos):
-        self.spalva = spalva
-        self.kojos = kojos
+class Darbuotojas:
+    def __init__(self, vardas, pavarde, ikainis):
+        self.vardas = vardas
+        self.pavarde = pavarde
+        self.ikainis = ikainis
 ```
 
 Sukurti (inicijuoti) objektai:
 ```python
-kate1 = Kate("pilka", 4)
-kate2 = Kate("juoda", 3)
+darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis", 20)
+darbuotojas2 = Darbuotojas("Laura", "Doveikaitė", 35)
 ```
 
 Iškviesti objektai:
 ```python
-print(kate1.spalva)
-print(kate2.kojos)
+print(darbuotojas1.vardas)
+print(darbuotojas1.vardas)
 
-# juoda
-# 3
+print(darbuotojas1.ikainis)
+print(darbuotojas2.ikainis)
 ```
 
 Pakeistos savybės:

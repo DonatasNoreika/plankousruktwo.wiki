@@ -9,11 +9,17 @@ Objektas – į vieną vienetą (klasę) sutalpintos susijusios savybės ir funk
 class Darbuotojas:
     pass
 
+
 darbuotojas1 = Darbuotojas()
 darbuotojas2 = Darbuotojas()
 
 print(darbuotojas1)
 print(darbuotojas2)
+```
+
+```output
+<__main__.Darbuotojas object at 0x000001AD04A539E0>
+<__main__.Darbuotojas object at 0x000001AD04A51490>
 ```
 
 Objekto klasė duomenų nesaugo. Ji yra lyg instrukcija, pagal kurią

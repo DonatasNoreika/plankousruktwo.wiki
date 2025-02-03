@@ -17,7 +17,7 @@ print(darbuotojas1)
 print(darbuotojas2)
 ```
 
-```
+```console
 <__main__.Darbuotojas object at 0x000001AD04A539E0>
 <__main__.Darbuotojas object at 0x000001AD04A51490>
 ```

@@ -73,6 +73,12 @@ darbuotojas1.ikainis = 25
 print(darbuotojas1.ikainis)
 ```
 
+
+```
+20
+25
+```
+
 Kaip sukuriamas metodas (objekto funkcija):
 
 ```python

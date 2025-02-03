@@ -11,6 +11,9 @@ class Darbuotojas:
 
 darbuotojas1 = Darbuotojas()
 darbuotojas2 = Darbuotojas()
+
+print(darbuotojas1)
+print(darbuotojas2)
 ```
 
 Objekto klasė duomenų nesaugo. Ji yra lyg instrukcija, pagal kurią

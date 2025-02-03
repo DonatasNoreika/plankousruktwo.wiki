@@ -128,34 +128,32 @@ darbuotojas1.dirbti(kartai=5, anonimiskai=True)
 ## Kaip pakeisti objekto spausdinimą (__str__ metodas):
 
 ```python
-class Kate:
-    def __init__(self, spalva, kojos):
-        self.spalva = spalva
-        self.kojos = kojos
+class Darbuotojas:
+    def __init__(self, vardas="Vardenis", pavarde="Pavardenis", ikainis=30):
+        self.vardas = vardas
+        self.pavarde = pavarde
+        self.ikainis = ikainis
 ```
 
 ```python
-kate5 = Kate("Juoda", 4)
-print(kate5)
-
-# <__main__.Kate object at 0x000001CADACB6940>
+darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis")
+print(darbuotojas1)
 ```
 
 ```python
-class Kate:
-    def __init__(self, spalva, kojos):
-        self.spalva = spalva
-        self.kojos = kojos
+class Darbuotojas:
+    def __init__(self, vardas="Vardenis", pavarde="Pavardenis", ikainis=30):
+        self.vardas = vardas
+        self.pavarde = pavarde
+        self.ikainis = ikainis
 
     def __str__(self):
-        return f"Spalva: {self.spalva}, kojos: {self.kojos}"
+        return f"Darbuotojas {self.vardas} {self.pavarde} ({self.ikainis})"
 ```
 
 ```python
-kate5 = Kate("Juoda", 4)
-print(kate5)
-
-# Spalva: Juoda, kojos: 4
+darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis")
+print(darbuotojas1)
 ```
 
 ## Kaip objektus sudėti į masyvą ir iš jo išimti:

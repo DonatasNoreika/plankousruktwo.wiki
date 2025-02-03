@@ -52,7 +52,7 @@ darbuotojas2 = Darbuotojas("Laura", "Doveikaitė", 35)
 Iškviesti objektai:
 ```python
 print(darbuotojas1.vardas)
-print(darbuotojas1.vardas)
+print(darbuotojas2.vardas)
 
 print(darbuotojas1.ikainis)
 print(darbuotojas2.ikainis)
@@ -61,8 +61,7 @@ print(darbuotojas2.ikainis)
 
 ```
 Tomas
-Tomas
-
+Laura
 20
 35
 ```

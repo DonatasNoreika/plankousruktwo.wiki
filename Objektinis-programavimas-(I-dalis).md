@@ -101,24 +101,29 @@ print(darbuotojas3.vardas, darbuotojas3.ikainis)
 ## Kaip sukurti metodą su skirtingu kiekiu argumentų:
 
 ```python
-class Kate:
-    def __init__(self, spalva, kojos):
-        self.spalva = spalva
-        self.kojos = kojos
+class Darbuotojas:
+    def __init__(self, vardas="Vardenis", pavarde="Pavardenis", ikainis=30):
+        self.vardas = vardas
+        self.pavarde = pavarde
+        self.ikainis = ikainis
 
-    def miaukseti(self, zinute = "Miau", kiekis = 1):
-        print(zinute * kiekis)
+    def dirbti(self, kartai = 1, anonimiskai = False):
+        for x in range(kartai):
+            if anonimiskai:
+                print("Darbuotojas dirba")
+            else:
+                print(f"{self.vardas} {self.pavarde} dirba")
 ```
 
 ```python
-kate5 = Kate("Juoda", 4)
+darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis")
 
-kate5.miaukseti()
-# Miau
-
-kate5.miaukseti("Murrrr", 5)
-# MurrrrMurrrrMurrrrMurrrrMurrrr
+darbuotojas1.dirbti()
 ```
+
+```python
+darbuotojas1.dirbti(kartai=5, anonimiskai=True)
+````
 
 ## Kaip pakeisti objekto spausdinimą (__str__ metodas):
 

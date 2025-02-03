@@ -98,6 +98,10 @@ darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis", 20)
 darbuotojas1.dirbti()
 ```
 
+```
+Tomas Jurgaitis dirba
+```
+
 ## Kaip sukurti objektą su skirtingu kiekiu savybių:
 
 ```python
@@ -113,9 +117,17 @@ darbuotojas2 = Darbuotojas("Laura", "Doveikaitė", 35)
 print(darbuotojas2.vardas, darbuotojas2.ikainis)
 ```
 
+```
+Laura 35
+```
+
 ```python
 darbuotojas3 = Darbuotojas()
 print(darbuotojas3.vardas, darbuotojas3.ikainis)
+```
+
+```
+Vardenis 30
 ```
 
 ## Kaip sukurti metodą su skirtingu kiekiu argumentų:
@@ -141,9 +153,21 @@ darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis", 20)
 darbuotojas1.dirbti()
 ```
 
+```
+Tomas Jurgaitis dirba
+```
+
 ```python
 darbuotojas1.dirbti(kartai=5, anonimiskai=True)
-````
+```
+
+```
+Darbuotojas dirba
+Darbuotojas dirba
+Darbuotojas dirba
+Darbuotojas dirba
+Darbuotojas dirba
+```
 
 ## Kaip pakeisti objekto spausdinimą (__repr__/__str__ metodas):
 

@@ -147,7 +147,7 @@ class Darbuotojas:
         self.pavarde = pavarde
         self.ikainis = ikainis
 
-    def __str__(self):
+    def __repr__(self):
         return f"Darbuotojas {self.vardas} {self.pavarde} ({self.ikainis})"
 ```
 

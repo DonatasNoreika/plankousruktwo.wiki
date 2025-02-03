@@ -81,24 +81,21 @@ darbuotojas1.dirbti()
 ## Kaip sukurti objektą su skirtingu kiekiu savybių:
 
 ```python
-class Kate:
-    def __init__(self, spalva = "juoda", kojos = 4):
-        self.spalva = spalva
-        self.kojos = kojos
+class Darbuotojas:
+    def __init__(self, vardas="Vardenis", pavarde="Pavardenis", ikainis=30):
+        self.vardas = vardas
+        self.pavarde = pavarde
+        self.ikainis = ikainis
 ```
 
 ```python
-kate3 = Kate("pilka", 4)
-print(kate3.spalva, kate3.kojos)
-
-# pilka 4
+darbuotojas2 = Darbuotojas("Laura", "Doveikaitė", 35)
+print(darbuotojas2.vardas, darbuotojas2.ikainis)
 ```
 
 ```python
-kate4 = Kate()
-print(kate4.spalva, kate4.kojos)
-
-# Juoda 4
+darbuotojas3 = Darbuotojas()
+print(darbuotojas3.vardas, darbuotojas3.ikainis)
 ```
 
 ## Kaip sukurti metodą su skirtingu kiekiu argumentų:

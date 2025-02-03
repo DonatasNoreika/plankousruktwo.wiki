@@ -58,6 +58,14 @@ print(darbuotojas1.ikainis)
 print(darbuotojas2.ikainis)
 ```
 
+
+```
+Tomas
+Tomas
+
+20
+35
+```
 Pakeistos savybės:
 ```python
 print(darbuotojas1.ikainis)

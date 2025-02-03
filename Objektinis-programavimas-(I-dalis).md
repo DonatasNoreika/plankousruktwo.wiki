@@ -102,7 +102,7 @@ print(darbuotojas3.vardas, darbuotojas3.ikainis)
 
 ```python
 class Darbuotojas:
-    def __init__(self, vardas="Vardenis", pavarde="Pavardenis", ikainis=30):
+    def __init__(self, vardas, pavarde, ikainis):
         self.vardas = vardas
         self.pavarde = pavarde
         self.ikainis = ikainis
@@ -116,7 +116,7 @@ class Darbuotojas:
 ```
 
 ```python
-darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis")
+darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis", 20)
 
 darbuotojas1.dirbti()
 ```
@@ -125,24 +125,24 @@ darbuotojas1.dirbti()
 darbuotojas1.dirbti(kartai=5, anonimiskai=True)
 ````
 
-## Kaip pakeisti objekto spausdinimą (__str__ metodas):
+## Kaip pakeisti objekto spausdinimą (__repr__/__str__ metodas):
 
 ```python
 class Darbuotojas:
-    def __init__(self, vardas="Vardenis", pavarde="Pavardenis", ikainis=30):
+    def __init__(self, vardas, pavarde, ikainis):
         self.vardas = vardas
         self.pavarde = pavarde
         self.ikainis = ikainis
 ```
 
 ```python
-darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis")
+darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis", 20)
 print(darbuotojas1)
 ```
 
 ```python
 class Darbuotojas:
-    def __init__(self, vardas="Vardenis", pavarde="Pavardenis", ikainis=30):
+    def __init__(self, vardas, pavarde, ikainis):
         self.vardas = vardas
         self.pavarde = pavarde
         self.ikainis = ikainis
@@ -152,7 +152,7 @@ class Darbuotojas:
 ```
 
 ```python
-darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis")
+darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis", 20)
 print(darbuotojas1)
 ```
 
@@ -160,7 +160,7 @@ print(darbuotojas1)
 
 ```python
 class Darbuotojas:
-    def __init__(self, vardas: str, pavarde: str, ikainis: int = 30):
+    def __init__(self, vardas, pavarde, ikainis=30):
         self.vardas = vardas
         self.pavarde = pavarde
         self.ikainis = ikainis

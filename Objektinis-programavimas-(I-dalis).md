@@ -62,21 +62,20 @@ print(darbuotojas1.ikainis)
 Kaip sukuriamas metodas (objekto funkcija):
 
 ```python
-class Kate:
-    def __init__(self, spalva, kojos):
-        self.spalva = spalva
-        self.kojos = kojos
+class Darbuotojas:
+    def __init__(self, vardas, pavarde, ikainis):
+        self.vardas = vardas
+        self.pavarde = pavarde
+        self.ikainis = ikainis
 
-
-    def miaukseti(self):
-        print("Miau")
+    def dirbti(self):
+        print(f"{self.vardas} {self.pavarde} dirba")
 ```
 
 ```python
-kate1 = Kate("pilka", 4)
-kate1.miaukseti()
+darbuotojas1 = Darbuotojas("Tomas", "Jurgaitis", 20)
 
-# Miau
+darbuotojas1.dirbti()
 ```
 
 ## Kaip sukurti objektą su skirtingu kiekiu savybių:

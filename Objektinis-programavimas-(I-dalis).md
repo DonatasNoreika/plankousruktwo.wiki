@@ -54,12 +54,9 @@ print(darbuotojas2.ikainis)
 
 Pakeistos savybės:
 ```python
-kate2.kojos = 4
-print(kate1.kojos)
-print(kate2.kojos)
-
-# 4
-# 4
+print(darbuotojas1.ikainis)
+darbuotojas1.ikainis = 25
+print(darbuotojas1.ikainis)
 ```
 
 Kaip sukuriamas metodas (objekto funkcija):

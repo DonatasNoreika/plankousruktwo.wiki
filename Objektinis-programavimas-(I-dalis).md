@@ -159,28 +159,19 @@ print(darbuotojas1)
 ## Kaip objektus sudėti į masyvą ir iš jo išimti:
 
 ```python
-class Kate:
-    def __init__(self, spalva, kojos):
-        self.spalva = spalva
-        self.kojos = kojos
+class Darbuotojas:
+    def __init__(self, vardas: str, pavarde: str, ikainis: int = 10):
+        self.vardas = vardas
+        self.pavarde = pavarde
+        self.ikainis = ikainis
 
+    def __repr__(self):
+        return f"Darbuotojas {self.vardas} {self.pavarde} ({self.ikainis})"
 
-kates = []
+darbuotojai = [Darbuotojas("Donatas", "Noreika"), Darbuotojas("Laura", "Doveikaitė", 22)]
 
-kate1 = Kate("Juoda", 4)
-kate2 = Kate("Balta", 4)
-kate3 = Kate("Pilka", 4)
-
-kates.append(kate1)
-kates.append(kate2)
-kates.append(kate3)
-
-for kate in kates:
-    print(kate.spalva, kate.kojos)
-
-# Juoda 4
-# Balta 4
-# Pilka 4
+for darbuotojas in darbuotojai:
+    print(darbuotojas)
 ```
 ## Kad nereikėtų taip kartotis:
 

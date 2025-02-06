@@ -221,7 +221,7 @@ Sukurkite ir išsibandykite funkcijas, kurios:
 3. Atspausdintų didžiausią iš kelių paduotų skaičių (panaudojant *args).
 4. Gražintų paduotą stringą atbulai.
 5. Atspausdintų, kiek paduotame stringe yra žodžių, didžiųjų ir mažųjų raidžių, skaičių.
-6. Gražintų sąrašą tik su nepasikartojančiais paduoto sąrašo elementais (pvz., jei masyve yra trys 5, turi likti vienas 5).
+6. Gražintų sąrašą tik su nepasikartojančiais paduoto sąrašo elementais (pvz., jei masyve yra trys 5-tai, turi likti vienas 5-tas).
 7. Gražintų, ar paduotas skaičius yra pirminis.
 8. Išrikiuotų paduoto stringo žodžius nuo paskutinio iki pirmojo
 9. Gražina, ar paduoti metai yra keliamieji, ar ne.

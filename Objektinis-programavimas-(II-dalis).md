@@ -3,7 +3,7 @@
 **Paveldėjimas (Inheritance)** – galimybė apjungti panašių objektų funkcionalumą, naudojant tėvines klases. Tai leidžia nekartoti panašaus ar to paties kodo. Taip pat nekeičiant paties objekto kodo, papildyti arba keisti jo funkcionalumą.
 
 ```python
-class Gyvunas():
+class Gyvunas:
     def __init__(self, vardas, spalva):
         self.vardas = vardas
         self.spalva = spalva
@@ -55,7 +55,7 @@ suo1.loti()
 ## Metodo (funkcijos) perrašymas (Overriding):
 
 ```python
-class Gyvunas():
+class Gyvunas:
     def __init__(self, vardas, spalva):
         self.vardas = vardas
         self.spalva = spalva
@@ -80,7 +80,7 @@ vezlys.begti()
 Kaip pasiekti tėvinės klasės metodą:
 
 ```python
-class Gyvunas():
+class Gyvunas:
     def __init__(self, vardas, spalva):
         self.vardas = vardas
         self.spalva = spalva

@@ -178,7 +178,7 @@ Python faile padaryti šiuos veiksmus (atskirai, ne iškart):
 * Faile main.py inicijuoti PythonKursas objektą su norimomis savybėmis
 * Paleisti abiejų objektų metodą destyti()
 
-## 3 užduotis
+## 3 užduotis (papildoma)
 Sukurti exe failą iš biudžeto programos, sukurtos darbo su failais paskaitoje (3 užduotis).
 
 [Atsakymai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Atsakymai_9)

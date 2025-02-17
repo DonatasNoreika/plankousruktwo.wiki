@@ -172,6 +172,7 @@ Python faile padaryti šiuos veiksmus (atskirai, ne iškart):
 * Faile python_kursas.py sukurti objekto klasę PythonKursas, kuri paveldėtų viską iš klasės Kursas, bei perrašytų metodą destyti() taip, kad jis spausdintų „Vyksta programavimas!“
 
 * Pagrindiniame projekto kataloge sukurti failą main.py
+* Faile main.py importuoti Kursas modulį (failą)
 * Faile main.py importuoti PythonKursas modulį (failą)
 * Faile main.py inicijuoti Kursas objektą su norimomis savybėmis
 * Faile main.py inicijuoti PythonKursas objektą su norimomis savybėmis

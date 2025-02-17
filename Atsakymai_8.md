@@ -5,7 +5,6 @@ class Automobilis:
         self.metai = metai
         self.modelis = modelis
         self.kuras = kuras
-        print(self.metai, self.modelis, self.kuras)
 
     def vaziuoti(self):
         print("Važiuoja")

@@ -36,3 +36,5 @@
 
 13 paskaita
 * TESTAS, kurso pabaigimas
+
+https://github.com/DonatasNoreika/20250217_vakaras.git

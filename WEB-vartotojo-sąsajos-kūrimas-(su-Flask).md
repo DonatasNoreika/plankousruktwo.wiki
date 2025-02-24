@@ -257,3 +257,5 @@ Sukurti puslapį, kuris leistų įvesti metus ir paspaudus patvirtinimo mygtuką
 
 ## 3 užduotis (papildoma)
 Sukurti puslapį, kuriame galima būtų įvesti pajamas arba išlaidas (su - ženklu), peržiūrėti juos bei paskaičiuotą visų sumų balansą.
+
+[Atsakymai](https://github.com/DonatasNoreika/atsakymai11_20241205.git)

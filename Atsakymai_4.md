@@ -56,7 +56,7 @@ print(round(skirtumas.total_seconds()), "sekundžių")
 
 alternatyva su papildoma biblioteka:
 
-# pip install pendulum
+pip install pendulum
 
 ```python
 import pendulum

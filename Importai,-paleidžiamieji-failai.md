@@ -180,6 +180,6 @@ Python faile padaryti šiuos veiksmus (atskirai, ne iškart):
 
 ## 3 užduotis (papildoma)
 * Perdaryti biudžeto programą per kelis failus (naujame projekte)
-* Sukurti paleidžiamą failą iš šios biudžeto programos.
+* Sukurti paleidžiamą failą (exe) iš šios biudžeto programos.
 
 [Atsakymai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Atsakymai_9)

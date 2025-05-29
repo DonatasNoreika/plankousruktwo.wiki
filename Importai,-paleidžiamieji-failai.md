@@ -179,6 +179,7 @@ Python faile padaryti šiuos veiksmus (atskirai, ne iškart):
 * Paleisti abiejų objektų metodą destyti()
 
 ## 3 užduotis (papildoma)
-Sukurti exe failą iš biudžeto programos, sukurtos darbo su failais paskaitoje (3 užduotis).
+* Perdaryti biudžeto programą per kelis failus (naujame projekte)
+* Sukurti paleidžiamą failą iš šios biudžeto programos.
 
 [Atsakymai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Atsakymai_9)

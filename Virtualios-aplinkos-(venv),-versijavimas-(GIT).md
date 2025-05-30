@@ -261,4 +261,5 @@ git clone git@github.com:DonatasNoreika/test.git
 (norimos repozitorijos adresą galite rasti nuėję į jos puslapį www.github.com ir paspaudę mygtuką Clone or download).
 
 # Užduotys
-Įkelti norimą programą (pvz. prieš tai sukurtą biudžeto) į github.com, padaryti pakeitimų ir užfiksuoti juos lokaliai (commit) ir github svetainėje (git push). Padaryti github repozitorijos kopiją į kitame projekte (arba kompiuteryje, pvz. su clone komanda).
+* Prisiregistruoti github'e. Atsisiųsti git. Nustatyti git git.
+* Įkelti norimą programą (pvz. prieš tai sukurtą biudžeto) į github.com, padaryti pakeitimų ir užfiksuoti juos lokaliai (commit) ir github svetainėje (git push). Padaryti github repozitorijos kopiją į kitame projekte (arba kompiuteryje, pvz. su clone komanda).

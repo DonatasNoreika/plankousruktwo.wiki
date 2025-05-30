@@ -241,7 +241,7 @@ git status
 
 2. Atšaukite paskutinius pakeitimus, įvedę komandą:
 ```cmd
-git checkout failas2.txt
+git restore failas2.txt
 ```
 
 3. Patikrinkite, ar pakeitimai buvo atlikti, įvedę:

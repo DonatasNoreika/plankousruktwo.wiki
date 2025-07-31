@@ -269,7 +269,7 @@ while True:
 
 ## 1 užduotis
 
-Parašyti kodą, kuri:s
+Parašyti kodą, kuris:
 1. Sukurtų failą „Tekstas.txt“ su pilnu tekstu, gauto python kode paleidus „import this“.
 2. Atspausdintų tekstą iš sukurto failo
 3. Paskutinėje sukurto failo eilutėje pridėtų šiandienos datą ir laiką

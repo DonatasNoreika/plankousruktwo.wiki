@@ -282,6 +282,7 @@ Susikurti kelis klasės objektus ir išbandyti visus metodus
 * Taip pat turėtų metodus, kurie leistų įdėti pinigų, išimti pinigų ir parodyti balansą
 * Inicijuoti šios klasės objektą su norimomis savybėmis ir paleisti jo metodus
 * Papildomai: įgyvendinti bendravimą su programos vartotoju, kad jis pats galėtų pridėti/išimti pinigų, pažiūrėti balansą
+* Papildomai: panaudoti pickle biblioteką, kad programos informacija nedingtų išjungus programą
 
 ## 3 užduotis:
 * Perdaryti 1 užduotį taip, kad spausdinant sakinio objektą, spausdintų ne objekto adresą, o įvestą tekstą (parašyti __str__/__repr__ metodą)

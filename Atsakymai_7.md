@@ -49,45 +49,30 @@ print(sakinys1)
 
 # Užduotis 2 (+3)
 ```python
-import datetime
+class BankoSaskaita:
+    def __init__(self, savininkas):
+        self.savininkas = savininkas
+        self.balansas = 0
 
-class Sukaktis:
-    def __init__(self, data_str: str):
-        """
-        Objektas saugo sukaktį
-        :param data_str: data tokiu formatu "%Y-%m-%d %H:%M:%S"
-        """
-        self.data = datetime.datetime.strptime(data_str, "%Y-%m-%d %H:%M:%S")
+    def prideti_pajamu(self, suma):
+        self.balansas += suma
 
-    def kiek_praejo(self):
-        skirtumas = datetime.datetime.today() - self.data
-        print(f"Nuo {self.data} praėjo:")
-        print(round(skirtumas.days // 365.25), "metų")
-        print(round(skirtumas.days // 365.25 * 12), "mėnesių")
-        print(round(skirtumas.days // 7), "savaičių")
-        print(skirtumas.days, "dienų")
-        print(round(skirtumas.total_seconds() / 60 / 60), "valandų")
-        print(round(skirtumas.total_seconds() / 60), "minučių")
-        print(round(skirtumas.total_seconds()), "sekundžių")
+    def prideti_islaidu(self, suma):
+        self.balansas -= suma
 
-    def ar_keliamieji(self):
-        return self.data.year % 400 == 0 or (self.data.year % 100 != 0 and self.data.year % 4 == 0)
+saskaita = BankoSaskaita("Domantas")
 
-    def atimti_dienu(self, dienos):
-        return self.data - datetime.timedelta(days=dienos)
-
-    def prideti_dienu(self, dienos):
-        return self.data + datetime.timedelta(days=dienos)
-
-    def __str__(self):
-        return self.data.__str__()
-
-
-sukaktis1 = Sukaktis("2000-01-01 12:12:12")
-
-sukaktis1.kiek_praejo()
-print(sukaktis1.ar_keliamieji())
-print(sukaktis1.atimti_dienu(3))
-print(sukaktis1.prideti_dienu(18))
-print(sukaktis1)
+while True:
+    choice = int(input("1 - pridėti, 2 - išimti, 3 - balansas, 0 - išeiti: "))
+    match choice:
+        case 1:
+            suma = abs(int(input("Suma: ")))
+            saskaita.prideti_pajamu(suma)
+        case 2:
+            suma = abs(int(input("Suma: ")))
+            saskaita.prideti_islaidu(suma)
+        case 3:
+            print(saskaita.balansas)
+        case 0:
+            break
 ```

@@ -278,11 +278,10 @@ Susikurti kelis klasės objektus ir išbandyti visus metodus
 
 ## 2 užduotis:
 
-Sukurti klasę Sukaktis, kuri turėtų savybę data (galima atskirai įvesti metus, mėnesius ir kt.) ir metodus, kurie:
-* Atspausdina, kiek nuo įvestos sukakties praėjo metų, savaičių, dienų, valandų, minučių, sekundžių
-* Gražina, ar nurodytos sukakties metai buvo keliamieji
-* Atima iš nurodytos datos nurodytą kiekį dienų ir gražina naują datą
-* Prideda prie nurodytos datos nurodytą kiekį dienų ir gražina naują datą
+* Sukurti klasę Banko Sąskaita, kuri turėtų savybes savininkas ir balansas
+* Taip pat turėtų metodus, kurie leistų įdėti pinigų, išimti pinigų ir parodyti balansą
+* Inicijuoti šios klasės objektą su norimomis savybėmis ir paleisti jo metodus
+* Papildomai: įgyvendinti bendravimą su programos vartotoju, kad jis pats galėtų pridėti/išimti pinigų, pažiūrėti balansą
 
 ## 3 užduotis:
 * Perdaryti 1 užduotį taip, kad spausdinant sakinio objektą, spausdintų ne objekto adresą, o įvestą tekstą (parašyti __str__/__repr__ metodą)

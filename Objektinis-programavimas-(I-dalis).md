@@ -286,6 +286,6 @@ Susikurti kelis klasės objektus ir išbandyti visus metodus
 
 ## 3 užduotis:
 * Perdaryti 1 užduotį taip, kad spausdinant sakinio objektą, spausdintų ne objekto adresą, o įvestą tekstą (parašyti __str__/__repr__ metodą)
-* Perdaryti 2 užduotį taip, kad spausdinant datos objektą, spausdintų ne objekto adresą, o įvestą datą (parašyti __str__/__repr__ metodą)
+* Perdaryti 2 užduotį taip, kad spausdinant datos objektą, spausdintų ne objekto adresą, o sąskaitos informaciją (parašyti __str__/__repr__ metodą)
 
 [Atsakymai](https://github.com/DonatasNoreika/plankousruktwo/wiki/Atsakymai_7)

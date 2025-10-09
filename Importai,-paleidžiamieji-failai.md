@@ -160,8 +160,8 @@ input("Norėdami uždaryti spauskite ENTER")
 ## 1 užduotis
 Python faile padaryti šiuos veiksmus (atskirai, ne iškart):
 1. Importuoti modulį datetime. Atsispausdinti šiandienos datą ir laiką kartu, tik datą (date.today()) bei tik laiką (.now().time()).
-2. Iš paketo datetime importuoti modulį date. Atsispausdinti šiandienos datą.
-3. Iš paketo datetime importuoti modulį date kaip data (as data). Atsispausdinti šiandienos datą.
+2. Iš modulio datetime importuoti klasę date. Atsispausdinti šiandienos datą.
+3. Iš modulio datetime importuoti klasę date kaip data (as data). Atsispausdinti šiandienos datą.
 
 ## 2 užduotis
 * Sukurti naują projektą mokymas

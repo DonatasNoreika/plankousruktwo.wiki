@@ -1,4 +1,4 @@
-# Užduotis 1 (+3)
+# Užduotis 1
 ```python
 class Sakinys:
     def __init__(self, tekstas: str):
@@ -47,7 +47,7 @@ sakinys1.info()
 print(sakinys1)
 ```
 
-# Užduotis 2 (+3)
+# Užduotis 2
 ```python
 class BankoSaskaita:
     def __init__(self, savininkas):

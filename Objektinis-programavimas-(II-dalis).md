@@ -109,7 +109,7 @@ class Tevas:
 
 
 class Vaikas(Tevas):
-    def __init__(self, vardas, pavarde, mokymosi_istaiga):
+    def __init__(self, vardas, pavarde, mokykla):
         super().__init__(vardas, pavarde)
         self.mokymosi_istaiga = mokymosi_istaiga
 
@@ -117,10 +117,10 @@ class Vaikas(Tevas):
 tevas = Tevas("Rokas", "Budreika")
 vaikas = Vaikas("Urtė", "Budreikaitė", "Čiurlionio menų gimnazija")
 
-print(tevas.mokymosi_istaiga)
+print(tevas.mokykla)
 # AttributeError: 'Tevas' object has no attribute 'mokymosi_istaiga'
 
-print(vaikas.mokymosi_istaiga)
+print(vaikas.mokykla)
 # Čiurlionio menų gimnazija
 ```
 # Užduotys

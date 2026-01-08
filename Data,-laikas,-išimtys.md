@@ -125,13 +125,13 @@ print(now.microsecond)
 
 Naudodami timedelta galime pamatuoti, per kiek laiko mūsų kompiuteris susidorojo su užduotimi, pvz.:
 ```python
-from time import time
+import time
 
-pradzia = time()
+pradzia = time.time()
 for x in range(1000000):
     print("Labas")
 
-pabaiga = time()
+pabaiga = time.time()
 print(f"Programa užtruko {pabaiga - pradzia}")
 ```
 

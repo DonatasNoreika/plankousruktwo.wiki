@@ -61,10 +61,20 @@ pip install pendulum
 ```python
 import pendulum
 
-dt1 = pendulum.datetime(2025, 5, 26, 15, 14, 29)
-dt2 = pendulum.datetime(2000, 1, 1, 0, 0, 0)
+while True:
+    try:
+        year = int(input("Metai: "))
+        month = int(input("Mėnuo: "))
+        day = int(input("Diena: "))
+        hour = int(input("Valandos: "))
+        minute = int(input("Minutės: "))
+        second = int(input("Sekundės: "))
+        data = pendulum.datetime(year, month, day, hour, minute, second)
+        break
+    except ValueError as err:
+        print("Neteisingai įvesta data:", err)
 
-diff = dt1.diff(dt2)
+diff = data.diff(pendulum.today())
 
 print("Years:", diff.in_years())
 print("Months:", diff.in_months())   # total months
@@ -73,4 +83,5 @@ print("Days:", diff.in_days())       # total days
 print("Hours:", diff.in_hours())       # total hours
 print("Minutes:", diff.in_minutes())       # total minutes
 print("Seconds:", diff.in_seconds())       # total seconds
+
 ```

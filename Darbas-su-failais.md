@@ -301,8 +301,8 @@ for numeris, zodis in enumerate(sarasas, 1):
 Sukurti programą, kuri:
 * Leistų vartotojui įrašyti norimą failo pavadinimą
 * Leistų vartotojui įvesti norimą teksto eilutę
-* Įrašytų įvestą tekstą į failą
-* Nutrauktų teksto įvedimą, vartotoji pageidaujant
+* Įrašytų įvestą tekstą į failą, vartotojo nurodytu pavadinimu
+* Leistų vartotojui įvesti dar vieną teksto eilutę, jei jis to pageidauja (galėtų įvesti neribotą kiekį teksto eilučių)
 
 Patarimai:
 * Sukurti while ciklą, kuris užsibaigtų tik įvedus vartotojui tuščią eilutę (nuspaudus ENTER)

@@ -299,9 +299,10 @@ for numeris, zodis in enumerate(sarasas, 1):
 
 ## 2 užduotis
 Sukurti programą, kuri:
-* Leistų vartotojui įvesti norimą eilučių kiekį
-* Leistų vartotojui įrašyti norimą kuriamo failo pavadinimą
-* Įrašytų įvestą tekstą atskiromis eilutėmis į failą
+* Leistų vartotojui įrašyti norimą failo pavadinimą
+* Leistų vartotojui įvesti norimą teksto eilutę
+* Įrašytų įvestą tekstą į failą
+* Nutrauktų teksto įvedimą, vartotoji pageidaujant
 
 Patarimai:
 * Sukurti while ciklą, kuris užsibaigtų tik įvedus vartotojui tuščią eilutę (nuspaudus ENTER)

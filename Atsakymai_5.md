@@ -76,18 +76,13 @@ with open("tekstas.txt", 'r', encoding="UTF-8") as file:
 
 # Užduotis 2
 ```python
-visas_tekstas = ""
-
-while True:
-    tekstas = input("Įveskite tekstą: ")
-    if not tekstas:
-        break
-    visas_tekstas += tekstas + "\n"
-
-failo_pavadinimas = input("Įveskite failo pavadinimą: ")
-
-with open(f"{failo_pavadinimas}.txt", 'w', encoding="UTF-8") as file:
-    file.write(visas_tekstas)
+pavadinimas = input("Įveskite norimą failo pavadinimą: ")
+with open(f"{pavadinimas}.txt", 'w', encoding="UTF-8") as file:
+    while True:
+        eilute = input("Įveskite norimą tekstą: ")
+        if not eilute:
+            break
+        file.write(eilute + "\n")
 ```
 
 # Užduotis 3

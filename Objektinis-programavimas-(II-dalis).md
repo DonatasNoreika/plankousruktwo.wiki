@@ -136,8 +136,8 @@ Sukurti programą, kuri:
 
 * Sukurti norimą Automobilio objektą
 * Sukurti norimą Elektromobilio objektą
-* Su sukurtu Automobilio objektu paleisti funkcijas vaziuoti, stoveti, pildyti_degalu
-* Su sukurtu Elektromobilio objektu paleisti funkcijas vaziuoti, stoveti, pildyti_degalu, vaziuoti_autonomiskai
+* Su sukurtu Automobilio objektu paleisti funkcijas vaziuoti, stoveti, pildyti
+* Su sukurtu Elektromobilio objektu paleisti funkcijas vaziuoti, stoveti, pildyti, vaziuoti_autonomiskai
 
 # 2 užduotis
 Sukurti programą, kuri:

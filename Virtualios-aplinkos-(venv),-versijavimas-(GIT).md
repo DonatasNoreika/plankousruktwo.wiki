@@ -107,7 +107,7 @@ setuptools 40.6.2
 
 * Į virtualią aplinką nededame jokių projekto (.py ir kitų) failų
 * Virtualios aplinkos katalogo nededame į versijų valdymo sistemų repozitorijas
-* Bet dedame requirements failą, kad kiti kodu besinaudojantys asmenys galėtų susikurti savo virtualias aplinkas
+* Bet į projekto pagrindinį katalogą dedame requirements failą, kad kiti kodu besinaudojantys asmenys galėtų susikurti savo virtualias aplinkas
 
 ## Kaip sukurti virtualią aplinką, kuriant PyCharm projektą?
 

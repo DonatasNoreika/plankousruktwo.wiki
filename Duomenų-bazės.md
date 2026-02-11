@@ -168,32 +168,37 @@ with conn:
     print(c.fetchall())
 ```
 
+## Pilnos programos su DB pavyzdys:
 ```python
 import sqlite3
 
-conn = sqlite3.connect("duomenu_baze.db")
+conn = sqlite3.connect("darbuotojai.db")
 c = conn.cursor()
 
 with conn:
     c.execute("""CREATE TABLE IF NOT EXISTS
-    darbuotojai (
-    vardas text,
-    pavarde text,
-    atlyginimas integer
-    )""")
+        darbuotojai (
+        vardas text,
+        pavarde text,
+        atlyginimas integer
+        )""")
 
 while True:
-    print("Įveskite darbuotoją")
-    vardas = input("Vardas: ")
-    pavarde = input("Pavarde:")
-    atlyginimas = int(input("atlyginimas :"))
+    veiksmas = int(input("1 - peržiūrėti, 2 - įvesti, 0 - išeiti: "))
+    match veiksmas:
+        case 1:
+            with conn:
+                c.execute("SELECT * FROM darbuotojai")
+                print(c.fetchall())
 
-    with conn:
-        c.execute(f"INSERT INTO darbuotojai VALUES ('{vardas}', '{pavarde}', {atlyginimas})")
-
-    with conn:
-        c.execute("SELECT * FROM darbuotojai")
-        print(c.fetchall())
+        case 2:
+            vardas = input("Vardas: ")
+            pavarde = input("Pavardė: ")
+            atlyginimas = int(input("Atlyginimas: "))
+            with conn:
+                c.execute(f'INSERT INTO darbuotojai VALUES ("{vardas}", "{pavarde}", {atlyginimas})')
+        case 0:
+            break
 
 ```
 

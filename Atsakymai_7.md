@@ -76,3 +76,52 @@ while True:
         case 0:
             break
 ```
+
+Su pickle
+
+```python
+import pickle
+
+
+class BankoSaskaita:
+    def __init__(self, savininkas):
+        self.savininkas = savininkas
+        self.balansas = self.nuskaityti_is_failo()
+
+    def prideti_pinigu(self, suma):
+        self.balansas += abs(suma)
+        self.irasyti_i_faila()
+
+    def isimti_pinigu(self, suma):
+        self.balansas -= abs(suma)
+        self.irasyti_i_faila()
+
+    def nuskaityti_is_failo(self):
+        try:
+            with open("balansas.pkl", 'rb') as file:
+                balansas = pickle.load(file)
+        except FileNotFoundError:
+            balansas = 0
+        return balansas
+
+    def irasyti_i_faila(self):
+        with open("balansas.pkl", 'wb') as file:
+            pickle.dump(self.balansas, file)
+
+
+saskaita = BankoSaskaita("Vardenis")
+
+while True:
+    veiksmas = int(input("1 - balansas, 2 - pridėti, 3 - išimti, 0 - išeiti: "))
+    match veiksmas:
+        case 1:
+            print(saskaita.balansas)
+        case 2:
+            suma = int(input("Pajamų suma: "))
+            saskaita.prideti_pinigu(suma)
+        case 3:
+            suma = int(input("Išlaidų suma: "))
+            saskaita.isimti_pinigu(suma)
+        case 0:
+            break
+```

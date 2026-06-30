@@ -111,7 +111,7 @@ class Tevas:
 class Vaikas(Tevas):
     def __init__(self, vardas, pavarde, mokykla):
         super().__init__(vardas, pavarde)
-        self.mokymosi_istaiga = mokymosi_istaiga
+        self.mokykla = mokykla
 
 
 tevas = Tevas("Rokas", "Budreika")

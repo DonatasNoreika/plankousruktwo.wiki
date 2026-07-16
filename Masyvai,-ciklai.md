@@ -419,7 +419,7 @@ Sukurti programą, kuri:
 * Jei vienas iš šių skaičių yra 5, atspausdinti „Pralaimėjai...“
 * Kitu atveju atspausdinti „Laimėjai!“
 
-Patarimas: Naudoti while ciklą, funkciją random.randint (import random), else, break
+Patarimas: Naudoti for ciklą, funkciją random.randint (import random), else, break
 
 Random skaičiaus generavimo pavyzdys:
 
